@@ -1,0 +1,16 @@
+name: Remove v0.5.1
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/remove-v051.yml
+permissions:
+  contents: write
+jobs:
+  remove:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Delete release v0.5.1
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release delete v0.5.1 --repo dictovod/PlatiPosle --yes
