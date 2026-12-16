@@ -1,5 +1,7 @@
 # PlatiPosle
 
+**Обзор** · [Интеграции и CLI для разработчиков (v1.0.0)](docs/cli.md)
+
 ПлатиПосле помогает пользоваться нейросетями и разбирать сайты. На сайте работают кабинет, чат и аудит. Помощник для Windows упрощает установку Cline.
 
 **[Скачать ZIP для Windows x64](https://github.com/dictovod/PlatiPosle/releases/latest)** · **[Открыть ПлатиПосле](https://platiposle.ru/)** · **[Личный кабинет](https://platiposle.ru/ai/cabinet/)**
