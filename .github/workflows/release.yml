@@ -12,6 +12,7 @@ jobs:
         with:
           lfs: true
       - name: Publish executable
+        if: hashFiles('PlatiPosle.exe') != ''
         env:
           GH_TOKEN: ${{ github.token }}
           TAG: ${{ github.ref_name }}
